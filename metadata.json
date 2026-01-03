@@ -1,0 +1,8 @@
+{
+  "name": "Tidy Notes",
+  "description": "A powerful, colorful, and intelligent note-taking application featuring rich text editing, voice memos, image attachments, drawing capabilities, and AI-powered note organization and summarization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
